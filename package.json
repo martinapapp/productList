@@ -1,0 +1,21 @@
+{
+  "name": "product-list",
+  "version": "1.0.0",
+  "description": "A React practice app exploring memoization and performance with a large fake product dataset.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.2"
+  },
+  "license": "MIT"
+}
